@@ -11,5 +11,23 @@ font-family: Arial;
 background-color: lightblue;
 
 }
-
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    /*alineacion en entorno al main axis */
+    justify-content:center;
+    /*alineacion en torno al cross axis */
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 600px;
+    height: 400px;
+    background-color: white;
+    border: black solid 3px;
+}
+.flex-item{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(43, 86, 136);
+    border: black dashed 2px;
+}
 
